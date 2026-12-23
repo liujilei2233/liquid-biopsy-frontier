@@ -203,18 +203,20 @@
   <div class="hero">
     <div>
       <div class="issue-line">
-        <span class="no">第 4 期</span>
-        <span>2026 年 11 月 16 日 · 星期一</span>
-        <span>覆盖 2026 年 11 月 9 日 – 11 月 15 日新发表或新公开的工作（另含 2 项补遗）</span>
+        <span class="no">第 9 期</span>
+        <span>2026 年 12 月 21 日 · 星期一</span>
+        <span>覆盖 2026 年 12 月 14 日 – 12 月 20 日新发表或新公开的工作（窗口内 5 项）</span>
       </div>
-      <h1>「极简模型报出 0.993，卵巢外验给出 0.964」：<em>片段组学的一周，数字越亮越要看验证等级</em></h1>
-      <p class="lede">本周是片段组学周：8 项中有 6 项直接关乎片段组学。Blackjack 仅用 2 个相似性特征加逻辑回归就报出 AUC 0.993——但那是同一公开数据集内的重复交叉验证，没有外部验证；同周的卵巢研究用 743 例多中心、内外部双测试集给出联合模型 AUC 0.964，才是本周证据最扎实的片段组学论文。mFrag 把外部甲基化参考嫁接到片段组学上，99% 特异性下肺癌灵敏度由 4.3% 升至 47.8%。另有两项补遗：FDA 首次凭 ctDNA 结果本身批准癌症疗法（Etcamah，9 月 4 日），以及被丢弃读段里的 GC 偏倚警示。本期共 8 项。</p>
+      <h1>Galleri 获 FDA 批准：<em>首个获批 MCED 的 I 期灵敏度约两成</em></h1>
+      <p class="lede">本期 5 项，宁缺毋滥。Galleri 经 PMA 成为首个获 FDA 批准的多癌种检测血液检测，但 SSED 口径 12 个月灵敏度 35.0%、I 期 21.4%，且性能来自冻存样本子集加权外推；Li 等前瞻多中心单 driver 变异 NSCLC MRD 提前量中位 8.4 个月；Nguyen Phuong 等把 fragmentome 推进到释放/清除动力学；SHERLOC v2 与 NanoFlux 两项预印本分别给出纵向 ctDNA 深度学习与 CSF 甲基化分类的克制增量。</p>
       <div class="hero-stats">
-        <div><b>8 项</b><span>本期精选（窗口内 6 项 + 补遗 2 项）</span></div>
-        <div><b>3 项</b><span>最优先精读</span></div>
-        <div><b>129,676 份</b><span>NIPT 样本重分析（Linthorst，DNASE1L3 研究）</span></div>
-        <div><b>0.964</b><span>卵巢联合模型外部测试 AUC</span></div>
+        <div><b>5 项</b><span>本期精选（窗口内 5 项）</span></div>
+        <div><b>35.0%</b><span>Galleri PATHFINDER 2 灵敏度（特异度 99.85%，SSED）</span></div>
+        <div><b>21.4%</b><span>Galleri I 期灵敏度（NHS-Galleri 13.6%）</span></div>
+        <div><b>8.4 个月</b><span>Li 等 NSCLC MRD 中位分子提前量</span></div>
       </div>
+    </div>
+    </div>
     </div>
     <figure>
       <svg class="hero-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="示意图：血管横截面内的 cfDNA 片段，少数高亮片段代表肿瘤来源信号">
@@ -328,226 +330,77 @@
       <h2>本期精选 · 前沿进展</h2>
       <p>同行评议论文、预印本与权威机构报告；每项区分「作者报告」与「本站判断」</p>
     </div>
-    <p class="sec-intro">筛选标准：聚焦 cfDNA 液体活检、泛癌早筛（MCED）与组织溯源（TOO），优先一手来源。点开任意一项的「五段拆解」可看完整评述。<b>本期说明：</b>本期共 8 项，其中窗口内正式入选 6 项、补遗 2 项（Etcamah：FDA 2026 年 9 月 4 日加速批准，前三期漏收；多重比对读段预印本：v1 发布于 2026 年 11 月 5 日，属第 3 期窗口，第 3 期检索漏收）。本周是片段组学周，6 项直接关乎片段组学方法与证据；其中 Blackjack 与 mFrag 为预印本，Illumina 双链 MRD（厂商口径、无临床数据）、Parikh &amp; Singal 述评等见延伸阅读，不计入精选。</p>
+    <p class="sec-intro">筛选标准：聚焦 cfDNA 液体活检、泛癌早筛（MCED）与组织溯源（TOO），优先一手来源。点开任意一项的「五段拆解」可看完整评述。<b>本期说明：</b>本期共 5 项，未满 8 项，宁缺毋滥。窗口内没有新的血浆 MCED / end-motif / 基础模型原创大队列；Poulsgaard 化疗后突变特征、Wigler MASQ、BillionToOne Northstar Clear（厂商白皮书）、LIBRA III 期启动等见主对话延伸阅读，不计入精选。</p>
 
     <div class="filters" role="group" aria-label="按主题筛选">
-      <button class="chip" data-filter="all" aria-pressed="true">全部 8 项</button>
+      <button class="chip" data-filter="all" aria-pressed="true">全部 5 项</button>
       <button class="chip" data-filter="meth" aria-pressed="false">甲基化 / 多模态</button>
       <button class="chip" data-filter="frag" aria-pressed="false">片段组学与核小体</button>
       <button class="chip" data-filter="clinic" aria-pressed="false">临床验证</button>
       <button class="chip" data-filter="mrd" aria-pressed="false">MRD 与产业动态</button>
     </div>
-    <p class="filter-note" id="filterNote">显示全部 8 项。</p>
+    <p class="filter-note" id="filterNote">显示全部 5 项。</p>
 
-    <!-- 1 Blackjack -->
-    <article class="paper" data-tags="frag">
-      <div class="meta"><span class="tag">片段组学与核小体</span><span>medRxiv · 2026 年 11 月 10 日发布</span><span>预印本 · 未同行评议</span></div>
-      <h3>Blackjack：仅用 2 个相似性特征 + 逻辑回归，报出 AUC 0.993 的片段组学早癌检测
-        <span class="en">Wood et al. · Blackjack Biotechnologies · medRxiv, 2026</span></h3>
-      <p class="one-liner">极简模型报出顶级性能：位置概率矩阵刻画片段位点上下文，2 个相似性特征加逻辑回归，98% 特异性下灵敏度 91.8%——但数字来自同一公开数据集内的重复交叉验证，无外部验证，作者全属商业公司。读方法，不采信数字。</p>
-      <div class="kpi-row">
-        <div class="kpi"><b>0.993</b><span>最低 AUC（95% CI 0.988–0.997，Cristiano 数据集）</span></div>
-        <div class="kpi"><b>91.8%</b><span>98% 特异性下最低灵敏度（95% CI 84.1%–96.0%）</span></div>
-        <div class="kpi"><b>574 例</b><span>两数据集合计（Jiang 122 例 + Cristiano 452 例，均为 FinaleDB 公开数据）</span></div>
-        <div class="kpi"><b>82%</b><span>TOO top-2 最低准确率（top-1 未报告）</span></div>
-      </div>
-      <details>
-        <summary>五段拆解</summary>
-        <div class="breakdown">
-          <div><h4>① 核心方法</h4><p>用位置概率矩阵（PPM）刻画个体 cfDNA 片段位点的序列上下文，算两个相似性特征（与已知健康队列、癌症队列 PPM 的相似度），再用逻辑回归二分类。卖点是「极少特征 + 简单模型」。</p></div>
-          <div><h4>② 样本与验证设计</h4><p>两个数据集均为 FinaleDB 已处理比对位置数据，无新采集队列。Jiang 数据集 122 例（32 健康 + 90 肝癌）；Cristiano 数据集 452 例（241 健康 + 211 癌症，7 个癌种）。随机分层 k 折交叉验证（10 折 CV、每实验 10 轮），不是按队列留出，也无整个数据集作外部验证；两数据集分别验证。</p></div>
-          <div><h4>③ 关键结果</h4><p>作者报告：Cristiano 总体 AUC 0.993（0.988–0.997），98% 特异度下灵敏度 91.8%（84.1%–96.0%）；I 期 AUC 0.991、灵敏度 89.8%，II 期 AUC 0.993、灵敏度 90.2%；8 个癌种最低 AUC 0.985、最低灵敏度 80.0%；~0.24x 低深度下性能稳定；TOO top-2 准确率最低 82%。Jiang 数据集 AUC 0.998、灵敏度 100.0%。</p></div>
-          <div><h4>④ 相对增量</h4><p>把「片段位点的序列上下文」压缩成 2 个可解释的相似性特征，用最简单的逻辑回归就报出顶级性能——如果数字可信，它挑战了「片段组学必须上复杂模型」的默认假设；即使数字不可信，其特征构造思路（PPM 相似度）本身值得借鉴。</p></div>
-          <div><h4>⑤ 最值得借鉴</h4><p>方法学部分——位置概率矩阵如何编码片段位点上下文、相似性特征如何定义；以及「简单模型先行」的对照意识：任何复杂模型都应先过这一关。</p></div>
-          <div class="risk"><h4>风险提示（作者自述 + 本站判断）</h4><p>全部作者为同一家商业公司，Wood 是创始人兼大股东与相关方法专利发明人；数据全部来自公开库 FinaleDB，无新队列、无前瞻样本，所谓「外部数据集」仍是公开数据复用；高 AUC 来自同一公开数据集内的重复随机 CV（每样本训练 90 次、测试 10 次），无独立外部验证；Jiang 仅 122 例且灵敏度 100% 本身即为警示信号；异常值剔除是否在每折内进行，正文未明确。引用 AUC 0.993 时必须同时写明「同一数据集内重复随机 CV、无外部验证」。</p></div>
-        </div>
-      </details>
-      <p class="src">来源：<a href="https://www.medrxiv.org/content/10.64898/2026.11.08.26366892v1" target="_blank" rel="noopener">medRxiv 预印本（DOI 10.64898/2026.11.08.26366892）</a></p>
+
+    <article class="paper" data-tags="meth clinic">
+      <div class="meta"><span class="tag">甲基化 / 多模态</span><span class="tag">临床验证</span><span>FDA · 2026 年 12 月 15 日</span><span>监管批准</span><span>窗口内</span></div>
+      <h3>Galleri 获 FDA 批准：首个获批多癌种检测血液检测，灵敏度 35.0% / 特异度 99.85%，I 期 21.4%
+        <span class="en">GRAIL Galleri · FDA PMA P260005, 2026</span></h3>
+      <p class="one-liner">监管里程碑与证据口径并读：批准依据是检测性能与获益-风险，不是死亡率获益；标签强制警示未检出全癌种 3 例中的 2 例。</p>
+      <div class="kpi-row"><div class="kpi"><b>35.0%</b><span>PATHFINDER 2 灵敏度（106/303）/ 特异度 99.85% / PPV 77.0%</span></div><div class="kpi"><b>21.4%</b><span>I 期灵敏度；II 期 33.3%、III 期 58.1%、IV 期 63.2%</span></div><div class="kpi"><b>94.3%</b><span>CSO 准确率（100/106）；NHS-Galleri 灵敏度 31.6%、PPV 66.2%</span></div><div class="kpi"><b>7,766 人</b><span>冻存血浆回顾检测子集，经抽样权重外推（非全队列前瞻检测）</span></div></div>
+      <details><summary>五段拆解</summary><div class="breakdown"><div><h4>① 核心方法</h4><p>甲基化 MCED + Cancer Signal Origin 预测，PMA 批准，处方、≥50 岁；附加而非替代指南单癌种筛查。</p></div><div><h4>② 样本与验证设计</h4><p>PATHFINDER 2 入组 35,878 人、12 个月可分析 22,698 人；获批版性能来自冻存子集加权外推，两研究前瞻均为早期版 MCED-V2。</p></div><div><h4>③ 关键结果</h4><p>12 个月 episode 灵敏度 35.0%/31.6%（两队列），无指南筛查癌种较高、有指南筛查癌种仅约两成。</p></div><div><h4>④ 相对增量</h4><p>MCED 进入 PMA 批准；上市后研究 GPAS 35,000 人、3 年三轮评价重复检测与指南筛查依从性。</p></div><div><h4>⑤ 最值得借鉴</h4><p>SSED 的加权外推与 differential bias 讨论；厂商「检出者 49% 为 I–II 期」须与 I 期灵敏度并置。</p></div>
+        <div class="risk"><h4>风险提示（本站判断）</h4><p>未证明降低癌症死亡率；重复筛查获益风险未建立；≥80 岁假阳性率更高；批准不等于医保覆盖。</p></div>
+      </div></details>
+      <p class="src">来源：<a href="https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older" target="_blank" rel="noopener">FDA 公告</a> · <a href="https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260005b.pdf" target="_blank" rel="noopener">SSED P260005 全文</a></p>
     </article>
-
-    <!-- 2 Liu 卵巢 -->
-    <article class="paper" data-tags="frag clinic">
-      <div class="meta"><span class="tag">片段组学与核小体</span><span class="tag">临床验证</span><span>Mol Biomed · 2026 年 11 月 9 日</span><span>同行评议</span></div>
-      <h3>术前卵巢肿物良恶性鉴别：片段组学 + CA125/HE4，外部测试 AUC 0.964
-        <span class="en">Liu et al. · Mol Biomed, 2026</span></h3>
-      <p class="one-liner">本周证据最扎实的片段组学论文：743 例多中心，训练集锁定截断值、内外部测试集双验证；片段组学补上了 CA125/HE4 阴性病例的漏检，联合模型两测试集 AUC 均为 0.964。</p>
-      <div class="kpi-row">
-        <div class="kpi"><b>743 例</b><span>多中心参与者：训练集、内部测试集、外部测试集与两个探索性队列</span></div>
-        <div class="kpi"><b>0.964</b><span>联合模型 AUC（内部与外部测试集均为 0.964）</span></div>
-        <div class="kpi"><b>88.4% / 89.2%</b><span>联合模型灵敏度（内部 / 外部测试集）</span></div>
-        <div class="kpi"><b>77.9% → 88.4%</b><span>联合模型特异度提升（内部测试集；外部由 78.9% 升至 91.5%）</span></div>
-      </div>
-      <details>
-        <summary>五段拆解</summary>
-        <div class="breakdown">
-          <div><h4>① 核心方法</h4><p>低深度全基因组测序提取四类片段组学特征（片段大小模式、核小体足迹相关特征、拷贝数变异、重复元件模式），堆叠机器学习模型；再与血清 CA125、HE4 联合。</p></div>
-          <div><h4>② 样本与验证设计</h4><p>多中心观察性诊断建模研究，743 名参与者，分训练集、内部测试集、外部测试集与两个探索性队列。模型开发与截断值选择仅限训练集，随后在内部与外部测试集评价——本周验证设计最干净的一篇。</p></div>
-          <div><h4>③ 关键结果</h4><p>作者报告：cfDNA 模型在内部测试集 AUC 0.930（95% CI 0.894–0.966），外部测试集 0.932（0.891–0.972）；联合 CA125 + HE4 后，两测试集 AUC 均升至 0.964（0.938–0.990 / 0.938–0.991）；在训练集来源的截断值下，联合模型灵敏度 88.4% 与 89.2%，特异度由 77.9% 升至 88.4%、由 78.9% 升至 91.5%。cfDNA 模型也能检出 CA125 和/或 HE4 低于常规阈值的癌症；事后分析显示加入 cfDNA 可补充 ROMA（卵巢恶性风险算法）的鉴别能力。</p></div>
-          <div><h4>④ 相对增量</h4><p>针对临床真实难题（术前良恶性肿物鉴别，而非健康对照）——病例-对照设计中最容易被谱偏倚放大的场景被换成了「良性肿物 vs 恶性」的硬对照；且片段组学补上了传统血清标志物阴性病例的漏检。</p></div>
-          <div><h4>⑤ 最值得借鉴</h4><p>四类特征的堆叠建模与「训练集锁定截断值、外部测试集评价」的干净流程；以及 CA125/HE4 阴性亚组的补充分析——这是片段组学作为「辅助分层」而非「替代诊断」的正确姿势。</p></div>
-          <div class="risk"><h4>风险提示（作者自述 + 本站判断）</h4><p>观察性诊断建模，非前瞻性验证；摘要未给出各队列例数、分期构成与早期（I 期）亚组性能；作者单位含商业测序公司（南京世和基因），存在利益关联；结论本身是「主张前瞻性评价」，尚未证明可改变术前决策。</p></div>
-        </div>
-      </details>
-      <p class="src">来源：<a href="https://doi.org/10.1186/s43556-026-00652-9" target="_blank" rel="noopener">Mol Biomed 原文（DOI 10.1186/s43556-026-00652-9）</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43002351/" target="_blank" rel="noopener">PubMed 摘要（PMID 43002351）</a></p>
-    </article>
-
-    <!-- 3 mFrag -->
-    <article class="paper" data-tags="frag meth">
-      <div class="meta"><span class="tag">片段组学与核小体</span><span class="tag">甲基化 / 多模态</span><span>bioRxiv · 2026 年 11 月 9 日发布</span><span>预印本 · 未同行评议</span></div>
-      <h3>mFrag：外部甲基化参考加权片段组学，肺癌早期检出 99% 特异性下灵敏度由 4.3% 升至 47.8%
-        <span class="en">Cui et al. · Sun Lab · bioRxiv, 2026</span></h3>
-      <p class="one-liner">不增加测序成本的融合：用公开甲基化图谱给片段组学特征加权，PR-AUC 由 0.455 升至 0.720；end 4-mer 基序特征同样受益——但测试集仅 46 例癌症，无外部队列。</p>
-      <div class="kpi-row">
-        <div class="kpi"><b>0.043 → 0.478</b><span>99% 特异性下灵敏度（相对 DELFI 式基线）</span></div>
-        <div class="kpi"><b>0.455 → 0.720</b><span>PR-AUC（相对 DELFI 式基线）</span></div>
-        <div class="kpi"><b>287 例</b><span>训练集：肺癌高危人群</span></div>
-        <div class="kpi"><b>46 例癌症</b><span>独立测试集：385 名非癌对照 + 46 例癌症（I 期 28 例）</span></div>
-      </div>
-      <details>
-        <summary>五段拆解</summary>
-        <div class="breakdown">
-          <div><h4>① 核心方法</h4><p>mFrag-Weight（用外部甲基化信息加权片段组学特征）+ mFrag-Net（片段组学特征与外部甲基化数据神经网络融合），两模型输出概率平均；用外部甲基化参考图谱给片段组学特征「加权」，而不需对同一批样本做甲基化测序。</p></div>
-          <div><h4>② 样本与验证设计</h4><p>训练集 287 名肺癌高危人群；独立病例对照测试集 385 名非癌对照 + 46 例癌症（I 期 28、II 期 12、III/IV 期 6）。单一测试集、无独立外部队列。代码已公开（github.com/Sun-lab/mFrag），无利益冲突声明。</p></div>
-          <div><h4>③ 关键结果</h4><p>作者报告：相对 DELFI 式片段组学基线，PR-AUC 0.455→0.720，99% 特异性下灵敏度 0.043→0.478，ROC-AUC 0.871→0.908；I 期肺癌 PR-AUC 0.314→0.558、ROC-AUC 0.855→0.894；用于 end 4-mer 基序特征亦有提升。</p></div>
-          <div><h4>④ 相对增量</h4><p>把「外部甲基化参考」嫁接到片段组学上——不增加测序成本，只用公开甲基化图谱做先验加权，就把高特异性下的灵敏度从几乎为零（4.3%）拉到 47.8%；思路与滑动 4-mer 方向直接相关（end 4-mer 基序特征同样受益）。</p></div>
-          <div><h4>⑤ 最值得借鉴</h4><p>加权而非拼接的融合方式——甲基化信息以权重形式进入片段特征，而不是把两套特征简单并联；以及用 PR-AUC 而非只报 ROC-AUC 报告类别不平衡下的性能。</p></div>
-          <div class="risk"><h4>风险提示（本站判断）</h4><p>单癌种（肺癌）；测试集仅 46 例癌症，99% 特异性下灵敏度 47.8% 的置信区间未在摘要中给出；单一测试集、无独立外部队列；预印本，未同行评议。基线 4.3% 的灵敏度本身也说明 DELFI 式基线在该队列上表现极差，提升幅度部分来自基线过弱。注意：第一作者 Saishi Cui 与第 2 期 Cui 等临床转化综述作者不同人。</p></div>
-        </div>
-      </details>
-      <p class="src">来源：<a href="https://www.biorxiv.org/content/10.64898/2026.10.28.762499v1" target="_blank" rel="noopener">bioRxiv 预印本（DOI 10.64898/2026.10.28.762499）</a></p>
-    </article>
-
-    <!-- 4 Yi 食管 -->
-    <article class="paper" data-tags="meth">
-      <div class="meta"><span class="tag">甲基化 / 多模态</span><span>Cancer Discovery · 2026 年 11 月 12 日在线</span><span>同行评议</span></div>
-      <h3>食管癌前病变 cfDNA 甲基化检测：前瞻社区筛查，11 基因 panel，78% 灵敏度但特异性仅 79%
-        <span class="en">Yi et al. · Cancer Discovery, 2026</span></h3>
-      <p class="one-liner">把检测终点前移到癌前病变（高级别上皮内瘤变），且有血管周上皮重塑的单细胞证据背书——但 79% 的特异性意味着筛查场景下每 5 个健康人就有 1 个假阳性，无法直接作为筛查工具。</p>
-      <div class="kpi-row">
-        <div class="kpi"><b>78%</b><span>前瞻社区筛查中标准化灵敏度（HGIN 或食管鳞癌终点）</span></div>
-        <div class="kpi"><b>79%</b><span>同期特异性——本期最应被点名的问题</span></div>
-        <div class="kpi"><b>76% / 86%</b><span>分期灵敏度：HGIN 76%、食管鳞癌 86%</span></div>
-        <div class="kpi"><b>11 个基因</b><span>cfDNA 甲基化 panel，经 3 个回顾性集 + 1 个筛查来源集验证</span></div>
-      </div>
-      <details>
-        <summary>五段拆解</summary>
-        <div class="breakdown">
-          <div><h4>① 核心方法</h4><p>全基因组甲基化谱发现食管鳞癌前病变（高级别上皮内瘤变 HGIN）为早期表观重编程阶段；整合空间与单细胞 RNA 测序定位到血管周上皮细胞群重塑，其甲基化特征可在 cfDNA 中检出；据此开发 11 基因 cfDNA 甲基化 panel。</p></div>
-          <div><h4>② 样本与验证设计</h4><p>前瞻社区筛查中评价；11 基因 panel 在三个回顾性病例对照集与一个独立的筛查来源病例对照集中验证。</p></div>
-          <div><h4>③ 关键结果</h4><p>作者报告：前瞻社区筛查中，对「高级别上皮内瘤变或食管鳞癌」这一临床可干预终点，标准化灵敏度 78%、特异性 79%；分期灵敏度：HGIN 76%、ESCC 86%。摘要未给出各队列例数、AUC 与置信区间。</p></div>
-          <div><h4>④ 相对增量</h4><p>把检测终点前移到癌前病变（HGIN），且有组织生物学机制背书（血管周上皮重塑的单细胞/空间证据）——不是纯黑盒标志物筛选；前瞻社区筛查场景的评价等级高于回顾性病例对照。</p></div>
-          <div><h4>⑤ 最值得借鉴</h4><p>从全基因组甲基化发现、单细胞/空间定位细胞来源、再到 11 基因 panel 的完整链条；以及把 HGIN 纳入可干预终点的设计——食管癌筛查的真正价值在癌前病变。</p></div>
-          <div class="risk"><h4>风险提示（本站判断）</h4><p>特异性 79% 是本期最应被点名的问题——筛查场景下 21% 假阳性率，阳性预测值在真实低患病率人群中会很低，无法直接作为筛查工具；摘要未报告例数、AUC 与置信区间，无法判断估计稳定性；panel 的三个回顾性验证集仍属病例对照设计。</p></div>
-        </div>
-      </details>
-      <p class="src">来源：<a href="https://doi.org/10.1158/2159-8290.CD-26-0691" target="_blank" rel="noopener">Cancer Discovery 原文（DOI 10.1158/2159-8290.CD-26-0691）</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43018467/" target="_blank" rel="noopener">PubMed 摘要（PMID 43018467）</a></p>
-    </article>
-
-    <!-- 5 Linthorst -->
-    <article class="paper" data-tags="frag">
-      <div class="meta"><span class="tag">片段组学与核小体</span><span>Frontiers in Immunology · 2026 年 11 月 10 日</span><span>同行评议</span></div>
-      <h3>机器学习从片段组学直接识别 DNASE1L3 R206C 纯合子：核酸酶功能本身就是片段组学的混杂变量
-        <span class="en">Linthorst &amp; Sistermans · Front. Immunol., 2026</span></h3>
-      <p class="one-liner">129,676 份 NIPT 低深度 WGS 重分析：随机森林识别 DNASE1L3 R206C 纯合子表型 AUC 0.98，仅 1,000 条片段仍有 AUC 0.96——且基因型与片段表型并不总是一致，片段组学队列必须考虑核酸酶功能状态。</p>
-      <div class="kpi-row">
-        <div class="kpi"><b>129,676 份</b><span>NIPT 低深度 WGS cfDNA 数据重分析（荷兰 TRIDENT-2）</span></div>
-        <div class="kpi"><b>0.98</b><span>随机森林 5 折交叉验证 AUC（平均准确率 0.97）</span></div>
-        <div class="kpi"><b>0.96</b><span>每样本仅 1,000 条片段时配对端片段大小特征的 AUC（SD 0.02）</span></div>
-        <div class="kpi"><b>169 例</b><span>ddPCR 验证基因型的血浆样本（63 份初训 + 106 份不一致者）</span></div>
-      </div>
-      <details>
-        <summary>五段拆解</summary>
-        <div class="breakdown">
-          <div><h4>① 核心方法</h4><p>重分析 129,676 份 NIPT 低深度 WGS cfDNA 数据；以 1,392 个片段组学特征（片段大小、切位基序、5′ 端 4-mer）训练 LDA/RF/MLP/SVC，识别 DNASE1L3 p.Arg206Cys（R206C）纯合子表型；基因型以 ddPCR 在 169 份血浆样本中验证。</p></div>
-          <div><h4>② 样本与验证设计</h4><p>129,676 份 NIPT 样本重分析；基因型确认的训练集仅 169 例，且经富集（非人群代表性抽样，纯合子占比人为抬高）。无癌症队列验证。</p></div>
-          <div><h4>③ 关键结果</h4><p>作者报告：随机森林 5 折交叉验证平均准确率 0.97、AUC 0.98；仅 4-bp 基序特征 AUC 0.97；配对端片段大小特征下采样至每样本 1,000 条片段时 AUC 仍 0.96（SD 0.02）；优于单倍型基因型推断（既往约 10% 错误率）。</p></div>
-          <div><h4>④ 相对增量</h4><p>证明核酸酶功能缺损本身的片段组学表型可被 ML 直接识别，无需依赖易错的基因型推断；且基因型与片段表型存在不一致——部分纯合子起初无异常片段谱、后续妊娠才出现，少数无对应基因型者聚类到纯合子旁。</p></div>
-          <div><h4>⑤ 最值得借鉴</h4><p>对片段组学研究者最直接的一课——片段组学混杂可来自核酸酶功能本身而非基因型；读任何片段组学队列时，DNASE1L3/DNASE1/DFFB 功能状态是应考虑的混杂变量。这与本站 2026 年 11 月 1 日创新标志物提案第 1 条（核酸酶校正的 end-motif 模型）直接呼应。</p></div>
-          <div class="risk"><h4>风险提示（本站判断）</h4><p>NIPT 孕妇队列，非癌症人群；训练集仅 169 例基因型确认样本且经富集，纯合子占比人为抬高，人群水平外推性能未报告；无癌症队列验证。</p></div>
-        </div>
-      </details>
-      <p class="src">来源：<a href="https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1887185/full" target="_blank" rel="noopener">Frontiers in Immunology 全文（DOI 10.3389/fimmu.2026.1887185）</a></p>
-    </article>
-
-    <!-- 6 Janjigian -->
     <article class="paper" data-tags="clinic mrd">
-      <div class="meta"><span class="tag">临床验证</span><span class="tag">MRD 与产业动态</span><span>Annals of Oncology · 2026 年 11 月 13 日在线</span><span>同行评议</span></div>
-      <h3>ctDNA 指导 dMMR 实体瘤术后辅助免疫治疗：前瞻 II 期，MRD 阳性者 11/13 清除
-        <span class="en">Janjigian et al. · Ann. Oncol., 2026</span></h3>
-      <p class="one-liner">ctDNA 从「预后分层」迈向「干预获益」的前瞻性干预数据：MRD 阳性者接受 6 个月 PD-1 阻断，85% 在 6 个月时 ctDNA 清除——但单臂、无随机对照，清除率高不等于复发减少。</p>
-      <div class="kpi-row">
-        <div class="kpi"><b>184 例</b><span>筛查的根治术后早期 dMMR 实体瘤患者</span></div>
-        <div class="kpi"><b>12.5%</b><span>MRD 阳性率（23/184）；可评估治疗者仅 13 例</span></div>
-        <div class="kpi"><b>85%</b><span>6 个月时 ctDNA 清除率（11/13）</span></div>
-        <div class="kpi"><b>92%</b><span>MRD 阴性观察者 2 年无复发生存率（14/152 复发）</span></div>
-      </div>
-      <details>
-        <summary>五段拆解</summary>
-        <div class="breakdown">
-          <div><h4>① 核心方法</h4><p>前瞻性 II 期干预研究：根治性切除后的早期错配修复缺陷（dMMR）实体瘤患者，术后以肿瘤知情 ctDNA 评估 MRD（血浆 ctDNA 突变须与切除肿瘤组织的体细胞突变匹配才确认为 MRD 阳性）；确诊 MRD 阳性者接受 6 个月 PD-1 阻断，评价 ctDNA 清除与 24 个月无复发生存；MRD 阴性者观察。</p></div>
-          <div><h4>② 样本与验证设计</h4><p>筛查 184 例根治术后早期 dMMR 实体瘤患者；23 例（12.5%）MRD 阳性，排除 1 例分入安慰剂者与 3 例已有同步影像学疾病者后 19 例符合条件；其中 6 例在开始 PD-1 治疗前已复发，剩余 13 例接受治疗。MRD 阳性患者中位随访 59 个月（95% CI 52–未达到）。</p></div>
-          <div><h4>③ 关键结果</h4><p>作者报告：13 例接受 PD-1 阻断者中 11 例（85%）6 个月时 ctDNA 清除；5 例（38%）在随访中复发。152 例 MRD 阴性观察者中 14 例（9%）复发，2 年无复发生存率 92%。</p></div>
-          <div><h4>④ 相对增量</h4><p>ctDNA 指导治疗从「预后分层」迈向「干预获益」——首批证明「按 MRD 阳性给药、阴性观察」这一策略在 dMMR 肿瘤中可操作且伴随高 ctDNA 清除率的前瞻性干预数据；且跨癌种（不限器官来源），与 dMMR 的泛癌种属性一致。</p></div>
-          <div><h4>⑤ 最值得借鉴</h4><p>MRD 确认的双重标准（血浆突变须与肿瘤组织突变匹配）——这是避免把克隆性造血等非肿瘤信号误判为 MRD 的关键设计；以及「6 例在治疗开始前已复发」的坦诚报告——MRD 阳性到启动治疗之间的时间窗本身就是干预成败的一部分。</p></div>
-          <div class="risk"><h4>风险提示（本站判断）</h4><p>单臂 II 期、无随机对照，不能证明 PD-1 治疗改善了结局（清除率高不等于复发减少）；MRD 阳性可评估者仅 13 例，样本极小；38% 治疗者仍复发，清除 ctDNA 不等于治愈；dMMR 人群本身对免疫治疗敏感，结论外推至 pMMR 肿瘤需谨慎。</p></div>
-        </div>
-      </details>
-      <p class="src">来源：<a href="https://doi.org/10.1016/j.annonc.2026.11.005" target="_blank" rel="noopener">Annals of Oncology 原文（DOI 10.1016/j.annonc.2026.11.005）</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43025593/" target="_blank" rel="noopener">PubMed 摘要（PMID 43025593）</a></p>
+      <div class="meta"><span class="tag">临床验证</span><span class="tag">MRD 与产业动态</span><span>JAMA Oncology · 2026 年 12 月 17 日</span><span>同行评议</span><span>窗口内新文</span></div>
+      <h3>Li 等：只追一个 driver 变异的 III 期 NSCLC MRD，前瞻多中心 n=199，纵向阳性 DFS HR 10.39
+        <span class="en">Li et al. · JAMA Oncology, 2026</span></h3>
+      <p class="one-liner">driver-informed 单变异追踪的可扩展方案：灵敏度 78.8%、NPV 95.2%、中位提前 8.4 个月，但事件仅 33 例。</p>
+      <div class="kpi-row"><div class="kpi"><b>HR 10.39</b><span>纵向 MRD 阳性 DFS 风险比（4.50–23.95）</span></div><div class="kpi"><b>78.8%</b><span>纵向灵敏度（26/33）；NPV 95.2%，EGFR 亚组 98.9%</span></div><div class="kpi"><b>8.4 个月</b><span>中位分子提前量（IQR 4.6–13.0）</span></div><div class="kpi"><b>199 例</b><span>14 家医院前瞻队列（EGFR 62.8%），中位随访 330 天</span></div></div>
+      <details><summary>五段拆解</summary><div class="breakdown"><div><h4>① 核心方法</h4><p>纵向追踪单个肿瘤确认的 driver 变异，而非全基因组 tumor-informed panel。</p></div><div><h4>② 样本与验证设计</h4><p>临床 III 期、driver 阳性、R0 切除 NSCLC 前瞻多中心观察队列，筛查 320 例、分析 199 例。</p></div><div><h4>③ 关键结果</h4><p>术后第 3 天 HR 7.80、1 个月 HR 4.54；特异度/PPV 摘要未报告。</p></div><div><h4>④ 相对增量</h4><p>单变异追踪的成本与可扩展性；前瞻设计、临床问题清晰。</p></div><div><h4>⑤ 最值得借鉴</h4><p>术后第 3 天即有强预后信号的时间窗设计。</p></div>
+        <div class="risk"><h4>风险提示（本站判断）</h4><p>随访短、DFS 事件仅 33 例、仅中国人群、driver 阴性不可外推；观察性不能证明 MRD 指导治疗获益。</p></div>
+      </div></details>
+      <p class="src">来源：<a href="https://pubmed.ncbi.nlm.nih.gov/43203449/" target="_blank" rel="noopener">PubMed 摘要（PMID 43203449，DOI 10.1001/jamaoncol.2026.5393）</a></p>
     </article>
-
-    <!-- 7 Etcamah 补遗 -->
-    <article class="paper" data-tags="clinic mrd">
-      <div class="meta"><span class="tag">临床验证</span><span class="tag">MRD 与产业动态</span><span>FDA 新闻稿 · 2026 年 9 月 4 日</span><span>补遗 · 非本周新发表</span></div>
-      <h3>Etcamah 补遗：FDA 首次凭 ctDNA 结果本身批准癌症疗法——camizestrant 加速批准
-        <span class="en">FDA / SERENA-6 · 2026</span></h3>
-      <p class="one-liner">批准日 9 月 4 日、前三期均漏收的补遗：FDA 首次凭「ctDNA 检出新发 ESR1 突变、影像学尚未进展」批准癌症疗法，同步批准 Guardant360 CDx 作伴随诊断——但这是加速批准，只看 PFS，咨询委员会曾以 6–3 反对。</p>
-      <div class="kpi-row">
-        <div class="kpi"><b>2026 年 9 月 4 日</b><span>FDA 加速批准日（补遗，非本周新发表）</span></div>
-        <div class="kpi"><b>16.0 vs 9.2 个月</b><span>SERENA-6 中位 PFS（HR 0.44，95% CI 0.31–0.60）</span></div>
-        <div class="kpi"><b>315 例</b><span>SERENA-6 全球 III 期随机双盲试验</span></div>
-        <div class="kpi"><b>6–3 反对</b><span>FDA 咨询委员会 2026 年 4 月 30 日投票（与批准并列）</span></div>
-      </div>
-      <details>
-        <summary>五段拆解</summary>
-        <div class="breakdown">
-          <div><h4>① 核心方法</h4><p>FDA 加速批准 Etcamah（camizestrant）+ CDK4/6 抑制剂，用于 HR+/HER2- 局部晚期或转移性乳腺癌成年患者，在 AI + CDK4/6 治疗期间经 FDA 授权检测发现 ESR1 突变时使用；同步批准 Guardant360 CDx 作为伴随诊断。这是 FDA 首次凭「ctDNA 检出新发耐药突变、影像学尚未进展」这一结果本身批准癌症疗法。</p></div>
-          <div><h4>② 样本与验证设计</h4><p>SERENA-6（NCT04964934，全球 III 期随机双盲，315 例）：ctDNA 监测发现新发 ESR1 突变且无影像进展者 1:1 随机，换 camizestrant 75 mg qd + 继续 CDK4/6（n=157）vs 继续 AI + CDK4/6（n=158）。</p></div>
-          <div><h4>③ 关键结果</h4><p>FDA 报告：中位 PFS 16.0 个月（95% CI 12.7–18.2）vs 9.2 个月（95% CI 7.2–9.5），HR 0.44（95% CI 0.31–0.60，P&lt;0.00001）；OS 尚未成熟；患者报告结局：整体健康状况恶化中位时间 21.0 个月 vs 6.4 个月（HR 0.54，95% CI 0.34–0.84）。</p></div>
-          <div><h4>④ 相对增量</h4><p>监管范式转移——ctDNA 从「监测标志物」升级为「触发治疗决策的法定依据」，且有伴随诊断同步获批形成闭环；SERENA-6 的「分子进展时换药」设计本身就是 ctDNA 指导治疗的教科书案例。</p></div>
-          <div><h4>⑤ 最值得借鉴</h4><p>试验设计——在影像进展之前、按分子进展随机分组；以及加速批准的完整逻辑链（PFS 获益 + 伴随诊断 + 确证性试验待验证）。</p></div>
-          <div class="risk"><h4>风险提示（本站判断）</h4><p>加速批准、只看 PFS、OS 未成熟；FDA 咨询委员会 2026 年 4 月 30 日以 6 比 3 投了反对——须与批准事实并列，不能只写获批；继续批准取决于确证性试验验证临床获益。</p></div>
-        </div>
-      </details>
-      <p class="src">来源：<a href="https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-breast-cancer-treatment" target="_blank" rel="noopener">FDA 新闻稿（2026 年 9 月 4 日）</a></p>
-    </article>
-
-    <!-- 8 多重比对 补遗 -->
     <article class="paper" data-tags="frag">
-      <div class="meta"><span class="tag">片段组学与核小体</span><span>medRxiv · v1 发布于 2026 年 11 月 5 日</span><span>预印本 · 未同行评议</span><span>第 3 期窗口补遗</span></div>
-      <h3>多重比对读段补遗：被丢弃的低质量比对读段也含早期癌症信号——但 GC 偏倚可能夸大了传统片段组学特征
-        <span class="en">Uppaluri et al. · GenepoweRx · medRxiv, 2026</span></h3>
-      <p class="one-liner">第 3 期窗口（11 月 5 日发布）漏收的补遗：被丢弃的 MAPQ&lt;30 读段在乳腺癌中 AUC 0.81——但更值得注意的是后半句：传统片段组学特征在严格 GC 控制后性能跌至接近随机水平。</p>
-      <div class="kpi-row">
-        <div class="kpi"><b>0.81</b><span>乳腺癌多重比对特征 AUC（95% CI 0.67–0.94）</span></div>
-        <div class="kpi"><b>0.64–0.76</b><span>经 GC 与测序深度校正后的乳腺癌 AUC</span></div>
-        <div class="kpi"><b>33 对</b><span>合计样本：乳腺癌 25 对 + HCC 8 对（1:1 匹配，同一批次）</span></div>
-        <div class="kpi"><b>≈随机水平</b><span>传统片段组学特征在 GC 控制分析下的表现</span></div>
-      </div>
-      <details>
-        <summary>五段拆解</summary>
-        <div class="breakdown">
-          <div><h4>① 核心方法</h4><p>分析通常被丢弃的低比对质量读段（MAPQ&lt;30 的多重比对片段占比），信号集中在着丝粒与异染色质来源占比；通过 GC/深度残差化与片段水平 GC 加权控制 GC 偏倚；并检验传统片段组学特征在 GC 控制前后的表现变化。</p></div>
-          <div><h4>② 样本与验证设计</h4><p>公开血浆 cfDNA WGS 数据；乳腺癌队列 25 例 I–III 期患者 + 25 例 1:1 匹配对照（按年龄、性别、吸烟、饮酒匹配，每对同一文库/测序批次）；HCC 队列 8 例早期患者 + 8 例匹配对照；合计 33 对。乳腺癌用留一对交叉验证；模型仅在乳腺癌中训练，随后不做改动地应用于 HCC 队列。</p></div>
-          <div><h4>③ 关键结果</h4><p>作者报告：乳腺癌多重比对特征 AUC 0.81（95% CI 0.67–0.94）；经 GC 含量与测序深度校正后 AUC 0.64–0.76，其中着丝粒/异染色质来源占比 AUC 0.71–0.76；HCC 中预先设定的多重比对特征 AUC 0.73，探索性锁定的异染色质特征 AUC 0.86（95% CI 0.62–1.00）；传统特征在未控制 GC 时 AUC 为乳腺癌 0.71、HCC 0.77，但在 GC 控制分析下降至接近随机水平。摘要未给出敏感性/特异性数值。</p></div>
-          <div><h4>④ 相对增量</h4><p>两点方法学警示都值得全领域注意——其一，「丢弃读段」本身可能携带信号（着丝粒/异染色质富集）；其二，也是更重要的，传统片段组学特征在严格 GC 控制后性能大幅缩水，提示既往部分片段组学研究的性能可能被 GC 偏倚夸大。</p></div>
-          <div><h4>⑤ 最值得借鉴</h4><p>GC 控制的完整操作——残差化 + 片段水平加权 + 四种 GC 处理分析下报告传统特征；以及「同一批次内配对」的设计：每对病例-对照用同一文库/测序批次，批次效应在设计层面就被压住。</p></div>
-          <div class="risk"><h4>风险提示（本站判断）</h4><p>样本极小（33 对，HCC 仅 8 对），HCC 的 0.86 来自探索性锁定特征、置信区间宽至 0.62–1.00；作者单位为商业公司 GenepoweRx；公开数据复用、无新队列；无敏感性/特异性数字；GC 校正后多重比对特征本身的 AUC 也降至 0.64–0.76，信号强度有限。本期核查以 v1 为准，v2（11 月 7 日）与 v3 已发布。</p></div>
-        </div>
-      </details>
-      <p class="src">来源：<a href="https://www.medrxiv.org/content/10.64898/2026.11.05.26367150v1" target="_blank" rel="noopener">medRxiv 预印本 v1（DOI 10.64898/2026.11.05.26367150）</a></p>
+      <div class="meta"><span class="tag">片段组学与核小体</span><span>PLoS Computational Biology · 2026 年 12 月 18 日</span><span>同行评议</span><span>窗口内新文</span></div>
+      <h3>Nguyen Phuong 等：cfDNA fragmentome 动力学机制模型，短片段脱落率约为长片段 7.4 倍
+        <span class="en">Nguyen Phuong et al. · PLoS Comput Biol, 2026</span></h3>
+      <p class="one-liner">把片段长度从静态分类特征推进到释放/清除动力学，与长度标志物的生物学解释直接相关；数据与代码公开。</p>
+      <div class="kpi-row"><div class="kpi"><b>7.4 倍</b><span>短片段脱落率相对长片段</span></div><div class="kpi"><b>HR 1.6</b><span>前 6 周动力学参数与 PFS 相关（1.2–2.1）</span></div><div class="kpi"><b>112 例</b><span>晚期癌免疫治疗（4 癌种）二次建模</span></div><div class="kpi"><b>开源</b><span>数据与代码公开（Zenodo / GitLab）</span></div></div>
+      <details><summary>五段拆解</summary><div class="breakdown"><div><h4>① 核心方法</h4><p>群体机制模型联合片段大小谱（短 75–&lt;580 bp、长 ≥580–1650 bp）与肿瘤动力学，估计释放/清除参数。</p></div><div><h4>② 样本与验证设计</h4><p>SChISM 前瞻非干预研究二次建模，单队列、无外部验证。</p></div><div><h4>③ 关键结果</h4><p>模型复现治疗启动期 cfDNA 峰值；短片段释放增强或清除减弱与 PFS 相关。</p></div><div><h4>④ 相对增量</h4><p>机制参数而非黑箱分数，连接 fragmentomics 与核小体/核酸酶生物学。</p></div><div><h4>⑤ 最值得借鉴</h4><p>开源可复现的机制建模写法。</p></div>
+        <div class="risk"><h4>风险提示（本站判断）</h4><p>癌种混合、总 cfDNA 非 ctDNA 特异信号；部分作者为 BIABooster 开发方员工/股东（已披露）；非临床预测工具已成立。</p></div>
+      </div></details>
+      <p class="src">来源：<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015017" target="_blank" rel="noopener">PLoS Computational Biology 原文（DOI 10.1371/journal.pcbi.1015017）</a></p>
+    </article>
+    <article class="paper" data-tags="clinic mrd">
+      <div class="meta"><span class="tag">临床验证</span><span class="tag">MRD 与产业动态</span><span>bioRxiv · 2026 年 12 月 15 日 v2</span><span>预印本</span><span>v2 更新</span></div>
+      <h3>SHERLOC v2 预印本：纵向 ctDNA 可解释深度学习，C-index 最高但增量仅约 +0.01–0.02
+        <span class="en">Mamann et al. · bioRxiv, 2026 (v2)</span></h3>
+      <p class="one-liner">大队列预训练 + 冻结 encoder 的规范做法；增量如实报告，不夸大。</p>
+      <div class="kpi-row"><div class="kpi"><b>0.733</b><span>PADA-1 C-index（12 种方法最高）</span></div><div class="kpi"><b>0.696</b><span>IMpower150 四时间点 C-index</span></div><div class="kpi"><b>+0.013–0.018</b><span>相对最佳竞争者的 C-index 增量</span></div><div class="kpi"><b>369 + 386 例</b><span>乳腺癌 / NSCLC landmark 队列内部拆分</span></div></div>
+      <details><summary>五段拆解</summary><div class="breakdown"><div><h4>① 核心方法</h4><p>低参数 Deep Cox，VAF 轨迹共享时间滤波器，突变谱由 MSK-CHORD 24,947 例预训练并冻结的 encoder 编码。</p></div><div><h4>② 样本与验证设计</h4><p>两试验队列内 100 次 train/test splits 比较，非跨试验外部验证。</p></div><div><h4>③ 关键结果</h4><p>Integrated AUC 0.770/0.765；去掉预训练 encoder 后下降。</p></div><div><h4>④ 相对增量</h4><p>小试验内不学突变表示、靠外部预训练；out-of-fold 校准。</p></div><div><h4>⑤ 最值得借鉴</h4><p>增量与显著性如实报告。</p></div>
+        <div class="risk"><h4>风险提示（本站判断）</h4><p>landmark 选择偏倚；跨癌种/跨 panel 泛化未直接证明；组织突变谱与血浆 VAF 的 domain shift。</p></div>
+      </div></details>
+      <p class="src">来源：<a href="https://doi.org/10.64898/2026.06.04.730097" target="_blank" rel="noopener">bioRxiv 预印本 v2（DOI 10.64898/2026.06.04.730097）</a></p>
+    </article>
+    <article class="paper" data-tags="meth clinic">
+      <div class="meta"><span class="tag">甲基化 / 多模态</span><span class="tag">临床验证</span><span>medRxiv · 2026 年 12 月 16 日</span><span>预印本</span><span>窗口内新文</span></div>
+      <h3>NanoFlux 预印本：CSF cfDNA Nanopore 甲基化脑肿瘤分类，验证 61.4% 但真实队列正确分类仅 21.7%
+        <span class="en">Freese et al. · medRxiv, 2026</span></h3>
+      <p class="one-liner">组织甲基化图谱向低肿瘤分数液体活检迁移 + 拒判阈值；瓶颈是检出而非分类。</p>
+      <div class="kpi-row"><div class="kpi"><b>61.4%</b><span>验证队列正确诊断（78/127），无误诊</span></div><div class="kpi"><b>21.7%</b><span>真实队列正确分类（13/60）</span></div><div class="kpi"><b>33.3%</b><span>真实队列肿瘤 DNA 检出（20/60）</span></div><div class="kpi"><b>3,871 例</b><span>组织 array 甲基化训练（18 类）</span></div></div>
+      <details><summary>五段拆解</summary><div class="breakdown"><div><h4>① 核心方法</h4><p>ensemble 甲基化分类器 + 置信阈值拒判，针对 CSF 低肿瘤分数与 Nanopore 数据。</p></div><div><h4>② 样本与验证设计</h4><p>验证 140 例 CSF cfDNA；独立真实队列 74 例影像怀疑脑肿瘤，活检参照。</p></div><div><h4>③ 关键结果</h4><p>既有方法最高 44.1%；14 例活检排除肿瘤者均正确提示无肿瘤 DNA。</p></div><div><h4>④ 相对增量</h4><p>完整迁移验证链与拒判设计。</p></div><div><h4>⑤ 最值得借鉴</h4><p>拒判避免误诊的报告方式。</p></div>
+        <div class="risk"><h4>风险提示（本站判断）</h4><p>CSF、已怀疑脑肿瘤人群，非血浆 MCED/TOO；组织 array 到 Nanopore CSF 的 domain shift；单中心。</p></div>
+      </div></details>
+      <p class="src">来源：<a href="https://www.medrxiv.org/content/10.64898/2026.12.14.26370349v1" target="_blank" rel="noopener">medRxiv 预印本（DOI 10.64898/2026.12.14.26370349）</a></p>
     </article>
 
   </section>
+
+
 
   <!-- ================= TOP 3 ================= -->
   <section id="top3">
@@ -558,23 +411,25 @@
     </div>
     <div class="top3">
       <div class="pick">
-        <span class="rank">No.1 — 方法学必读</span>
-        <h3>Blackjack（medRxiv, 2026）</h3>
-        <p>本周方法学上最值得拆解的一篇：2 个相似性特征 + 逻辑回归的极简设计直指「简单模型先行」的方法论；但精读的目的是拆方法、不是采信数字——AUC 0.993 来自同一公开数据集内的重复随机 CV，无外部验证，且作者全属商业公司。</p>
+        <span class="rank">No.1 — MCED 监管与证据口径必读</span>
+        <h3>Galleri FDA 批准与 SSED（P260005, 2026）</h3>
+        <p>首个获批 MCED 的子集加权、分期灵敏度与标签警示，是后续所有 MCED 比较的基准文件。</p>
       </div>
       <div class="pick">
-        <span class="rank">No.2 — 证据等级必读</span>
-        <h3>Liu 等卵巢片段组学（Mol Biomed, 2026）</h3>
-        <p>本周证据等级最高的片段组学论文：743 例多中心、训练集锁定截断值、内外部测试集双验证，联合 CA125/HE4 后 AUC 0.964；且对照是术前良性肿物而非健康人，是「辅助分层」而非「替代诊断」的正确姿势。</p>
+        <span class="rank">No.2 — 前瞻 MRD 设计必读</span>
+        <h3>Li 等单 driver 变异 NSCLC MRD（JAMA Oncology, 2026）</h3>
+        <p>前瞻多中心、单变异追踪、提前量与 NPV 完整报告，设计可借鉴。</p>
       </div>
       <div class="pick">
-        <span class="rank">No.3 — 融合思路必读</span>
-        <h3>mFrag（bioRxiv, 2026）</h3>
-        <p>融合思路最值得借鉴的一篇：外部甲基化参考加权片段组学特征，不增加测序成本就把 99% 特异性下肺癌灵敏度从 4.3% 拉到 47.8%，end 4-mer 基序特征同样受益；但测试集仅 46 例癌症、无外部队列，数字须打折扣读。</p>
+        <span class="rank">No.3 — fragmentome 机制必读</span>
+        <h3>Nguyen Phuong 等 fragmentome 动力学（PLoS Comput Biol, 2026）</h3>
+        <p>片段长度从静态特征到释放/清除动力学，与长度标志物生物学最贴合且开源。</p>
       </div>
     </div>
 
   </section>
+
+
 
   <!-- ================= BACKGROUND ================= -->
   <section id="background">
@@ -898,6 +753,24 @@
         <p class="src">来源：<a href="https://doi.org/10.1093/annonc/mdy269.048" target="_blank" rel="noopener">DOI 10.1093/annonc/mdy269.048</a> · ESMO 2018 会议摘要 · Plasma cell-free DNA (cfDNA) assays for early multi-cancer detection: The circulating cell-free genome atlas (CCGA) study</p>
       </div>
       <div class="tl-item">
+        <span class="year">2018 · 11</span>
+        <h3>片段大小选择：90–150 bp 富集放大 ctDNA 信号（Mouliere et al., Science Translational Medicine）</h3>
+        <p><b>发表时间与期刊：</b>2018 年 11 月 7 日，<i>Science Translational Medicine</i>；第一作者 Mouliere 等。<b>核心方法：</b>用 344 份血浆样本、200 名癌症患者，以低深度全基因组测序（0.4×）调查 ctDNA 片段大小；对其中 19 名患者做肿瘤指导的个性化深度测序，以确定突变 ctDNA 的大小分布；开发体外（in vitro）与计算机内（in silico）两种片段大小选择方法。<b>关键结果：</b>ctDNA 富集于 90–150 bp 片段；选 90–150 bp 片段后，肿瘤 DNA 检出中位富集超过 2 倍（超过 95% 的病例）、超过 4 倍（超过 10% 的病例）；大小选择后检出了原本未检出的临床可操作突变与拷贝数变异；整合片段长度与拷贝数分析的预测模型 AUC 大于 0.99（不用片段特征时小于 0.80）；胶质瘤、肾癌、胰腺癌患者识别 AUC 大于 0.91（不用片段特征时小于 0.5）。<b>为什么是经典：</b>片段大小选择的经典论文，90–150 bp 富集是片段组学的基础事实之一；它证明片段长度本身就是可放大的检测信号，不必只靠加深测序。局限：晚期癌症患者队列，不是早期筛查；AUC 是整合片段长度加拷贝数的模型性能，不是单看片段大小的性能。</p>
+        <p class="src">来源：<a href="https://doi.org/10.1126/scitranslmed.aat4921" target="_blank" rel="noopener">DOI 10.1126/scitranslmed.aat4921</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30404863/" target="_blank" rel="noopener">PubMed PMID 30404863</a> · Enhanced detection of circulating tumor DNA by fragment size analysis</p>
+      </div>
+      <div class="tl-item">
+        <span class="year">2018 · 11</span>
+        <h3>末端坐标标志物：片段在哪里终止也是信号（Jiang et al., PNAS）</h3>
+        <p><b>发表时间与期刊：</b>2018 年 11 月 13 日，<i>Proceedings of the National Academy of Sciences</i>（2018 年 10 月 29 日在线发表）；第一作者 Jiang 等。<b>核心方法：</b>提出 cfDNA 片段末端坐标（preferred end coordinates）作为 ctDNA 标志物：先用肝移植受者血浆证明肝源性 cfDNA 分子更常终止于特定基因组坐标，再在肝细胞癌（HCC）与慢性乙肝患者血浆中寻找肿瘤相关末端坐标；另开发检测体细胞突变总池（pool of somatic variants）的方法。<b>关键结果：</b>基因组中存在数百万个肿瘤相关血浆 DNA 末端坐标；带肿瘤相关末端的分子丰度与肿瘤 DNA 分数相关，即使在浅深度测序的 HCC 血浆样本中也是如此——90 例 HCC 血浆仅 1.5× 单倍体深度测序，肿瘤相关末端丰度仍与肿瘤 DNA 分数相关，且在 HCC 中较健康、乙肝携带者、肝硬化组富集；体细胞突变总池共 11,903 个，无先验肿瘤信息的血浆筛查回收其中 10,050 个（84%）。<b>为什么是经典：</b>片段末端坐标标志物的奠基工作，与片段组学末端方向直接相关；摘要明确点出浅深度下仍可采样，关乎低深度 WGS 的成本效益。局限：摘要未给 AUC、灵敏度、特异度等具体性能数字；HCC 单癌种概念验证，不是泛癌早筛。利益关联：作者持 Grail 股权、任顾问，研究获 Grail 资助并有相关专利申请。</p>
+        <p class="src">来源：<a href="https://doi.org/10.1073/pnas.1814616115" target="_blank" rel="noopener">DOI 10.1073/pnas.1814616115</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30373822/" target="_blank" rel="noopener">PubMed PMID 30373822</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6243268/" target="_blank" rel="noopener">PMC 全文 PMC6243268</a> · Preferred end coordinates and somatic variants as signatures of circulating tumor DNA associated with hepatocellular carcinoma</p>
+      </div>
+      <div class="tl-item">
+        <span class="year">2018 · 11</span>
+        <h3>cfMeDIP-seq：少量 cfDNA 的甲基化组同时做检出与分类（Shen et al., Nature）</h3>
+        <p><b>发表时间与期刊：</b>2018 年 11 月，<i>Nature</i>（2018 年 11 月 14 日在线发表）；第一作者 Shen 等。<b>核心方法：</b>开发灵敏的免疫沉淀法 cfMeDIP-seq，分析少量 cfDNA 的甲基化组，检测富集肿瘤特异模式的大规模 DNA 甲基化改变，并在多癌种的大量血浆样本中做癌症检出与分类。<b>关键结果：</b>摘要只作定性表述——能检出肿瘤特异的大规模甲基化改变，在多癌种血浆样本中检出与分类表现稳健；摘要未给样本量、癌种数、AUC、灵敏度、特异度等任何具体数字，本条目不写具体数字。<b>为什么是经典：</b>cfDNA 甲基化组学（cfMeDIP-seq）的奠基论文，MCED 甲基化路线的起点之一；它证明少量血浆 cfDNA 的甲基化组就足以同时做检出与分类。局限：摘要层面无可核实的性能数字；cfMeDIP-seq 是甲基化方法，不是片段组学。</p>
+        <p class="src">来源：<a href="https://doi.org/10.1038/s41586-018-0703-0" target="_blank" rel="noopener">DOI 10.1038/s41586-018-0703-0</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30429608/" target="_blank" rel="noopener">PubMed PMID 30429608</a> · Sensitive tumour detection and classification using plasma cell-free DNA methylomes</p>
+      </div>
+      <div class="tl-item">
         <span class="year">2018 · 12</span>
         <h3>偶发胚系突变：10,888 例 cfDNA 测序里的遗传警示（Slavin et al., Journal of Clinical Oncology）</h3>
         <p><b>发表时间与期刊：</b>2018 年 12 月 10 日，<i>Journal of Clinical Oncology</i> 36(35):3459–3465（2018 年 10 月 19 日在线发表）；第一作者 Slavin（希望之城）等。<b>核心方法：</b>回顾性分析 10,888 名未筛选的晚期（III/IV 期）实体瘤患者，2015 年 11 月至 2016 年 12 月间接受 Guardant360 检测（70–73 基因）；分析 16 个可干预的遗传性癌症易感基因中的偶发疑似胚系突变。<b>关键结果：</b>156 人（1.4%）检出疑似遗传性癌症突变，涉及 11 个基因；&lt;50 岁者 3.0% vs ≥50 岁者 1.2%（P&lt;0.001）；检出率最高的癌种为卵巢癌 8.13%、前列腺癌 3.46%、胰腺癌 3.34%、乳腺癌 2.2%；12 名多次送检患者的检出结果一致。<b>为什么是经典：</b>它第一次在大样本上量化了 cfDNA 体细胞检测的「附带发现」：每 100 名做 cfDNA 测序的晚期患者中就有 1–2 人携带疑似遗传性癌症突变，其中年轻患者与卵巢癌、前列腺癌、胰腺癌患者比例更高。这一发现把「偶发胚系突变的结果返还与遗传咨询」变成了液体活检临床落地必须回答的问题；区分体细胞突变与胚系突变（如配对白细胞测序、变异等位基因频率线索）也自此成为 cfDNA 检测设计的一部分。局限：回顾性观察、晚期患者队列；检出的是「疑似」胚系突变，未经胚系确认检测；不是早筛。</p>
@@ -955,7 +828,7 @@
       </div>
       <div>
         <h4>本期说明</h4>
-        <p>本页为第 4 期（2026 年 11 月 16 日），覆盖 2026 年 11 月 9 日至 11 月 15 日新发表或新公开的工作，另含 2 项补遗（Etcamah：FDA 2026 年 9 月 4 日加速批准；多重比对读段预印本：v1 发布于 2026 年 11 月 5 日），共 8 项；文中数字均来自所附一手来源链接，预印本与厂商发布已在对应条目中标注。下一期将于下周一更新。</p>
+        <p>本页为第 9 期（2026 年 12 月 21 日），覆盖 2026 年 12 月 14 日至 12 月 20 日新发表或新公开的工作，窗口内入选 5 项，宁缺毋滥；文中数字均来自所附一手来源链接，预印本与厂商发布已在对应条目中标注。下一期将于下周一更新。</p>
         <p>本站内容为科研信息整理，不构成医疗建议；具体检测的临床使用请以监管批准与临床指南为准。</p>
       </div>
     </div>
